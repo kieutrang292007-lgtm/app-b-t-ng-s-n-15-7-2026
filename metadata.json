@@ -1,0 +1,8 @@
+{
+  "name": "Remix: Định Giá Bất Động Sản AI - ValuEstate",
+  "description": "Nền tảng Saas bất động sản cao cấp tích hợp AI định giá bất động sản tự động, viết bài quảng cáo, bộ lọc bản đồ nâng cao, CRM chăm sóc khách hàng, cổng thanh toán và quản lý ký gửi.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

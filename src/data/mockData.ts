@@ -1,0 +1,331 @@
+import { Agent, Listing, Lead, NewsPost } from '../types';
+
+export const mockAgents: Agent[] = [
+  {
+    id: 'a1',
+    name: 'Nguyễn Thành Nam',
+    avatar: 'https://images.unsplash.com/photo-1560250097-0b93528c311a?auto=format&fit=crop&q=80&w=200',
+    phone: '0901 234 567',
+    email: 'nam.nguyen@valuestate.vn',
+    rating: 4.9,
+    listingsCount: 24,
+    zalo: '0901234567',
+    whatsapp: '+84901234567'
+  },
+  {
+    id: 'a2',
+    name: 'Lê Minh Hương',
+    avatar: 'https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&q=80&w=200',
+    phone: '0988 777 999',
+    email: 'huong.le@valuestate.vn',
+    rating: 4.8,
+    listingsCount: 18,
+    zalo: '0988777999',
+    whatsapp: '+84988777999'
+  },
+  {
+    id: 'a3',
+    name: 'Trần Hoàng Lâm',
+    avatar: 'https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?auto=format&fit=crop&q=80&w=200',
+    phone: '0933 456 789',
+    email: 'lam.tran@valuestate.vn',
+    rating: 4.7,
+    listingsCount: 15,
+    zalo: '0933456789',
+    whatsapp: '+84933456789'
+  },
+  {
+    id: 'a4',
+    name: 'Phạm Quỳnh Chi',
+    avatar: 'https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&q=80&w=200',
+    phone: '0911 222 333',
+    email: 'chi.pham@valuestate.vn',
+    rating: 5.0,
+    listingsCount: 12,
+    zalo: '0911222333',
+    whatsapp: '+84911222333'
+  }
+];
+
+export const mockListings: Listing[] = [
+  {
+    id: 'l1',
+    title: 'Căn hộ Penthouse Horizon view sông Sài Gòn',
+    type: 'sell',
+    category: 'chung_cu',
+    price: 12.8,
+    priceUnit: 'Billion',
+    area: 145,
+    bedrooms: 3,
+    bathrooms: 3,
+    frontage: false,
+    streetWidth: 20,
+    legal: 'Sổ hồng',
+    direction: 'Đông Nam',
+    address: 'Horizon Tower, Phường Thảo Điền, Quận 2, TP. Thủ Đức, TP.HCM',
+    province: 'Hồ Chí Minh',
+    district: 'Quận 2',
+    ward: 'Thảo Điền',
+    image: 'https://images.unsplash.com/photo-1545324418-cc1a3fa10c00?auto=format&fit=crop&q=80&w=600',
+    gallery: [
+      'https://images.unsplash.com/photo-1545324418-cc1a3fa10c00?auto=format&fit=crop&q=80&w=600',
+      'https://images.unsplash.com/photo-1512917774080-9991f1c4c750?auto=format&fit=crop&q=80&w=600',
+      'https://images.unsplash.com/photo-1613490493576-7fde63acd811?auto=format&fit=crop&q=80&w=600'
+    ],
+    description: 'Penthouse cực kỳ sang trọng nằm tại tháp Horizon Thảo Điền. Thiết kế kính tràn từ sàn đến trần bao trọn view sông Sài Gòn thơ mộng và Landmark 81. Nội thất bàn giao cao cấp từ các thương hiệu châu Âu. Đầy đủ tiện ích 5 sao: hồ bơi tràn bờ, phòng gym, khu BBQ, an ninh 24/7.',
+    agent: mockAgents[0],
+    isFeatured: true,
+    isVip: true,
+    views: 1250,
+    createdDate: '2026-06-01',
+    amenities: ['Hồ bơi', 'Khu BBQ', 'Hồ bơi tràn', 'Gym', 'Khu vui chơi trẻ em', 'Hầm xe rộng']
+  },
+  {
+    id: 'l2',
+    title: 'Nhà phố 4 tầng mặt tiền kinh doanh sầm uất',
+    type: 'sell',
+    category: 'nha_pho',
+    price: 16.5,
+    priceUnit: 'Billion',
+    area: 85,
+    bedrooms: 4,
+    bathrooms: 4,
+    frontage: true,
+    streetWidth: 12,
+    legal: 'Sổ đỏ',
+    direction: 'Đông',
+    address: 'Mặt tiền đường Phan Xích Long, Phường 2, Quận Phú Nhuận, TP.HCM',
+    province: 'Hồ Chí Minh',
+    district: 'Quận Phú Nhuận',
+    ward: 'Phường 2',
+    image: 'https://images.unsplash.com/photo-1564013799919-ab600027ffc6?auto=format&fit=crop&q=80&w=600',
+    gallery: [
+      'https://images.unsplash.com/photo-1564013799919-ab600027ffc6?auto=format&fit=crop&q=80&w=600',
+      'https://images.unsplash.com/photo-1580587771525-78b9dba3b914?auto=format&fit=crop&q=80&w=600'
+    ],
+    description: 'Vị trí đắc địa nhất khu Phan Xích Long sầm uất, Phú Nhuận. Thích hợp mở văn phòng công ty, spa, phòng khám, hoặc kinh doanh ẩm thực. Nhà xây dựng kiên cố 1 trệt, 3 lầu, có giếng trời thông thoáng, lề đường rộng 4m đỗ xe thoải mái.',
+    agent: mockAgents[1],
+    isFeatured: true,
+    isVip: true,
+    views: 940,
+    createdDate: '2026-06-05',
+    amenities: ['Mặt tiền đường lớn', 'Lề đường rộng', 'Gần siêu thị', 'Gần công viên', 'Gần bệnh viện']
+  },
+  {
+    id: 'l3',
+    title: 'Biệt thự đơn lập sân vườn Vinhomes Riverside',
+    type: 'sell',
+    category: 'biet_thu',
+    price: 45.0,
+    priceUnit: 'Billion',
+    area: 320,
+    bedrooms: 5,
+    bathrooms: 6,
+    frontage: false,
+    streetWidth: 15,
+    legal: 'Sổ hồng',
+    direction: 'Đông Bắc',
+    address: 'Khu Bằng Lăng, Vinhomes Riverside, Phường Việt Hưng, Quận Long Biên, Hà Nội',
+    province: 'Hà Nội',
+    district: 'Quận Long Biên',
+    ward: 'Việt Hưng',
+    image: 'https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&q=80&w=600',
+    gallery: [
+      'https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&q=80&w=600',
+      'https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&q=80&w=600',
+      'https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?auto=format&fit=crop&q=80&w=600'
+    ],
+    description: 'Biệt thự đẳng cấp hoàng gia tại tiểu khu Bằng Lăng Vip nhất dự án Vinhomes Riverside. View trực diện sông sinh thái, sân vườn rộng xanh mướt được chăm sóc kỹ lưỡng. Không gian nghỉ dưỡng yên bình vô đối, dịch vụ và an ninh biệt lập đẳng cấp quốc tế.',
+    agent: mockAgents[3],
+    isFeatured: true,
+    isVip: false,
+    views: 1820,
+    createdDate: '2026-05-20',
+    amenities: ['View sông', 'Sân vườn riêng', 'An ninh 3 lớp', 'Hồ bơi câu lạc bộ', 'Sân Golf mini']
+  },
+  {
+    id: 'l4',
+    title: 'Đất nền phân lô sổ đỏ trung tâm TP. Thừa Thiên Huế',
+    type: 'sell',
+    category: 'dat_nen',
+    price: 3.2,
+    priceUnit: 'Billion',
+    area: 110,
+    frontage: true,
+    streetWidth: 8,
+    legal: 'Sổ đỏ',
+    direction: 'Tây Nam',
+    address: 'Đường Tố Hữu kéo dài, Phường Xuân Phú, TP. Huế',
+    province: 'Huế',
+    district: 'TP Huế',
+    ward: 'Xuân Phú',
+    image: 'https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&q=80&w=600',
+    gallery: [
+      'https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&q=80&w=600'
+    ],
+    description: 'Đất nền thổ cư 100% cực đẹp, hạ tầng hoàn thiện, đường nhựa 8m thông thênh ô tô tránh nhau thoải mái. Khu dân cư trí thức, an ninh, tiện ích vây quanh bán kính 500m: chợ, UBND, trường học các cấp. Giá cực tốt để đầu tư sinh lời.',
+    agent: mockAgents[2],
+    isFeatured: false,
+    isVip: false,
+    views: 450,
+    createdDate: '2026-06-08',
+    amenities: ['Đường nhựa lớn', 'Điện nước âm', 'Gần chợ', 'Gần trường học']
+  },
+  {
+    id: 'l5',
+    title: 'Căn hộ Vinhomes Grand Park Studio giá rẻ',
+    type: 'rent',
+    category: 'chung_cu',
+    price: 6.5,
+    priceUnit: 'Million/month',
+    area: 32,
+    bedrooms: 1,
+    bathrooms: 1,
+    legal: 'Hợp đồng mua bán',
+    direction: 'Nam',
+    address: 'Phân khu Rainbow, Vinhomes Grand Park, Phường Long Thạnh Mỹ, Quận 9, TP.HCM',
+    province: 'Hồ Chí Minh',
+    district: 'Quận 9',
+    ward: 'Long Thạnh Mỹ',
+    image: 'https://images.unsplash.com/photo-1502672260266-1c1ef2d93688?auto=format&fit=crop&q=80&w=600',
+    gallery: [
+      'https://images.unsplash.com/photo-1502672260266-1c1ef2d93688?auto=format&fit=crop&q=80&w=600'
+    ],
+    description: 'Cơ hội thuê căn hộ Studio full nội thất tại Vinhomes Quận 9. Đầy đủ giường tủ, máy lạnh, máy giặt, bếp từ. Phù hợp cho người độc thân hoặc cặp đôi trẻ. Miễn phí phí quản lý 1 năm đầu. Sử dụng tiện ích hồ bơi và đại công viên 36ha.',
+    agent: mockAgents[2],
+    isFeatured: false,
+    isVip: false,
+    views: 310,
+    createdDate: '2026-06-09',
+    amenities: ['Full nội thất', 'Hồ bơi free', 'Bảo vệ 24/7', 'Khuôn viên siêu rộng']
+  },
+  {
+    id: 'l6',
+    title: 'Nhà nguyên căn mặt tiền Thảo Điền cho thuê làm Spa',
+    type: 'rent',
+    category: 'nha_pho',
+    price: 45.0,
+    priceUnit: 'Million/month',
+    area: 120,
+    bedrooms: 3,
+    bathrooms: 3,
+    frontage: true,
+    streetWidth: 10,
+    legal: 'Sổ hồng',
+    direction: 'Tây Bắc',
+    address: 'Đường Nguyễn Văn Hưởng, Phường Thảo Điền, Quận 2, TP.HCM',
+    province: 'Hồ Chí Minh',
+    district: 'Quận 2',
+    ward: 'Thảo Điền',
+    image: 'https://images.unsplash.com/photo-1605276374104-dee2a0ed3cd6?auto=format&fit=crop&q=80&w=600',
+    gallery: [
+      'https://images.unsplash.com/photo-1605276374104-dee2a0ed3cd6?auto=format&fit=crop&q=80&w=600'
+    ],
+    description: 'Nhà nguyên căn cho thuê mặt tiền đường sầm uất Thảo Điền Quận 2. Khu tập trung người nước ngoài sinh sống, kinh tế phát triển cao, thích hợp làm Spa cao cấp, Văn phòng công ty, thẩm mỹ viện hoặc nhà hàng ẩm thực Á-Âu.',
+    agent: mockAgents[0],
+    isFeatured: true,
+    isVip: false,
+    views: 520,
+    createdDate: '2026-06-03',
+    amenities: ['Khu người nước ngoài', 'Chỗ đỗ ô tô', 'Sân trước rộng', 'Thiết kế hiện đại']
+  }
+];
+
+export const mockNews: NewsPost[] = [
+  {
+    id: 'n1',
+    title: 'Bất động sản quý 2/2026: Làn sóng phục hồi lan rộng khắp cả nước',
+    summary: 'Thị trường ghi nhận lượng giao dịch tăng vọt ở phân khúc chung cư và đất nền thổ cư nhờ chính sách tín dụng thông thoáng hơn và nhu cầu thực tăng trưởng.',
+    content: 'Thị trường bất động sản đang chứng kiến sự trỗi dậy mạnh mẽ trong giai đoạn quý 2 năm 2026. Báo cáo từ các đơn vị nghiên cứu thị trường cho thấy số lượng giao dịch thành công tăng gần 35% so với cùng kỳ năm trước. Tâm điểm dòng tiền đổ về các dự án có pháp lý hoàn chỉnh ở các vùng đô thị vệ tinh lớn như Bình Dương, Đồng Nai tại miền Nam, và Bắc Ninh, Hưng Yên tại miền Bắc. Chuyên gia dự báo xu thế tăng giá nhẹ từ 5-10% sẽ tiếp tục kéo dài cuối năm khi lãi suất cho vay mua nhà vẫn được ngân hàng duy trì ở mức hấp dẫn.',
+    category: 'Thị trường',
+    author: 'Nguyễn Văn Minh - Viện Nghiên Cứu BĐS',
+    image: 'https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&q=80&w=400',
+    views: 1420,
+    date: '2026-06-08'
+  },
+  {
+    id: 'n2',
+    title: 'Chiến thuật đầu tư đất nền vùng ven an toàn từ các cá mập tài chính',
+    summary: 'Lời khuyên từ các nhà đầu tư sừng sỏ về cách lựa chọn đất nền có biên độ lợi nhuận cao và hạn chế tối đa rủi ro chôn vốn.',
+    content: 'Thay vì đổ xô đi gom đất theo phong trào sốt ảo, những nhà đầu tư thông minh luôn chú trọng ba yếu tố cốt lõi: Pháp lý chuẩn chỉ - Vị trí kết nối giao thông - Biên độ gia tăng hạ tầng thực tế. Việc tìm kiếm quỹ đất có sổ đỏ sẵn, bám dọc theo các tuyến đường vành đai đang triển khai hoặc gần các cụm công nghiệp luôn đảm bảo tính thanh khoản tốt kể cả khi thị trường biến động trầm lắng.',
+    category: 'Đầu tư',
+    author: 'Trần Thảo Vy - Chuyên gia Đầu tư BĐS',
+    image: 'https://images.unsplash.com/photo-1591375275653-031d6eeaf740?auto=format&fit=crop&q=80&w=400',
+    views: 950,
+    date: '2026-06-05'
+  },
+  {
+    id: 'n3',
+    title: 'Nguyên lý định giá bất động sản theo phương pháp so sánh trực tiếp',
+    summary: 'Tìm hiểu quy tắc thu thập khảo sát dữ liệu giá bất động sản tương đồng để ra được mức giá chính xác nhất trước khi xuống tiền.',
+    content: 'Phương pháp so sánh là phương pháp định giá phổ biến và có độ chuẩn xác cao nhất đối với các bất động sản thổ cư riêng lẻ. Quá trình này đòi hỏi thu thập tối thiểu 3-5 bất động sản tương tự đã có giao dịch thành công trong khu vực lân cận, sau đó tiến hành điều chỉnh giá dựa trên sự sai biệt về diện tích, ngõ hẻm rộng hẹp, hướng nhà và hiện trạng pháp lý.',
+    category: 'Kinh nghiệm',
+    author: 'Phòng Thẩm Định Giá ValuEstate',
+    image: 'https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&q=80&w=400',
+    views: 1120,
+    date: '2026-06-03'
+  }
+];
+
+export const mockLeads: Lead[] = [
+  {
+    id: 'c1',
+    name: 'Đặng Minh Khôi',
+    phone: '0909 333 444',
+    email: 'khoi.dang@gmail.com',
+    source: 'Website Định giá',
+    status: 'new',
+    interestCategory: 'Chung cư 3 phòng ngủ Thảo Điền',
+    budget: '10 - 14 Tỷ',
+    note: 'Cần tìm căn hộ chung cư view sông cao cấp ở Quận 2 làm quà cưới cho con trai, thích hướng mát mẻ Đông Nam.',
+    createdDate: '2026-06-09'
+  },
+  {
+    id: 'c2',
+    name: 'Vũ Thị Thanh Hà',
+    phone: '0977 123 456',
+    email: 'hathinhan.vu@yahoo.com',
+    source: 'Quảng cáo Facebook',
+    status: 'contacted',
+    interestCategory: 'Nhà phố kinh doanh Phú Nhuận',
+    budget: '15 - 18 Tỷ',
+    note: 'Đã tư vấn qua điện thoại 1 lần. Khách có nhã ý muốn đi xem nhà thực tế mặt tiền Phan Xích Long vào thứ bảy.',
+    createdDate: '2026-06-08'
+  },
+  {
+    id: 'c3',
+    name: 'Phan Anh Tuấn',
+    phone: '0935 888 999',
+    email: 'tuanpa@gmail.com',
+    source: 'Tìm kiếm tự nhiên',
+    status: 'negotiation',
+    interestCategory: 'Biệt thự Vinhomes Riverside',
+    budget: '40 - 50 Tỷ',
+    note: 'Đang thương lượng bớt lộc và gia hạn thanh toán. Khách hàng đã đồng ý cọc 500 triệu nếu bên bán bao sang tên sổ.',
+    createdDate: '2026-06-02'
+  },
+  {
+    id: 'c4',
+    name: 'Lê Hoàng Sơn',
+    phone: '0962 111 222',
+    email: 'sonlh@hotmail.com',
+    source: 'Zalo Ads',
+    status: 'closed',
+    interestCategory: 'Studio Vinhomes Grand Park',
+    budget: '6 - 7 Triệu/tháng',
+    note: 'Đã ký hợp đồng thuê 2 năm thành công, thu phí hoa hồng 1 tháng tiền nhà. Khách đã dọn đồ vào ở.',
+    createdDate: '2026-05-25'
+  },
+  {
+    id: 'c5',
+    name: 'Trần Mai Hoa',
+    phone: '0902 444 555',
+    email: 'maihoa88@gmail.com',
+    source: 'Website Định giá',
+    status: 'interested',
+    interestCategory: 'Đất nền Xuân Phú Huế',
+    budget: '3 - 3.5 Tỷ',
+    note: 'Khách quan tâm cao vì đất sổ đỏ nằm gần khu Tố Hữu. Đang chờ dòng tiền cơ cấu từ ngân hàng để chốt phương án.',
+    createdDate: '2026-06-07'
+  }
+];
